@@ -150,6 +150,9 @@ Count: 4
 * Temperature updates in real time
 * Counter increases with every button press
 
+## 📟 Output Demonstration
+![LCD Output](https://github.com/radhikasatavkar12-tech/Task1/blob/main/task%201%20output.png)
+
 ---
 
 ## ✅ Task Completion Checklist
